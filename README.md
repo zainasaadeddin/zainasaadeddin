@@ -2,7 +2,8 @@
 
 I'm Zaina, an independent machine-learning engineer from Palestine. I'm very passionate about building tools and products with system design mindset. 
 
-- Recently finished my Research Fellowship at [Fatima Fellowship](https://www.fatimafellowship.com/) 🌎 worked on probing multilingual/low-resource language models for factual knowledge.
+- Claude Certified Architect Specialist 
+- Fellow at [Fatima Fellowship](https://www.fatimafellowship.com/) 🌎 worked on probing multilingual/low-resource language models for factual knowledge.
 - I'm [Uplimit](https://uplimit.com/)  consulting and Ambassador! ✨
 - I'm looking to collaborate on ML/DL/NLP projects or research labs 🚀
 - [LinkedIn](https://www.linkedin.com/in/zainasaadeddin/)  | [Twitter](https://twitter.com/zainasaadeddin)
