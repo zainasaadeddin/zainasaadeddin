@@ -4,7 +4,7 @@ I'm Zaina, an independent machine-learning engineer from Palestine. I'm very pas
 
 - Claude Certified Architect Specialist 
 - Fellow at [Fatima Fellowship](https://www.fatimafellowship.com/) 🌎 worked on probing multilingual/low-resource language models for factual knowledge.
-- onsulting and Ambassador! [Uplimit](https://uplimit.com/)  c ✨
+- consulting and Ambassador! [Uplimit](https://uplimit.com/)   ✨
 - I'm looking to collaborate on ML/DL/NLP projects or research labs 🚀
 - [LinkedIn](https://www.linkedin.com/in/zainasaadeddin/)  | [Twitter](https://twitter.com/zainasaadeddin)
 
